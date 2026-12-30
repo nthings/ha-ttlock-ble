@@ -18,7 +18,7 @@
   "iot_class": "local_push",
   "issue_tracker": "https://github.com/roquerodrigo/ha-ttlock-ble/issues",
   "requirements": [
-    "ttlock-ble==0.4.1"
+    "ttlock-ble @ git+https://github.com/nthings/ttlock-ble@c32885dadcf1e0d77d6d5c9d0a1975b76ae30d2a"
   ],
   "version": "3.13.3"
 }
